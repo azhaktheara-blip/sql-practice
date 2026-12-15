@@ -1,0 +1,9 @@
+experiment_id,user_id,assigned_at,variant
+checkout_copy_v1,1,2026-01-01 09:00:00,control
+checkout_copy_v1,2,2026-01-01 09:10:00,treatment
+checkout_copy_v1,3,2026-01-01 10:00:00,control
+checkout_copy_v1,4,2026-01-01 10:30:00,treatment
+checkout_copy_v1,5,2026-01-01 11:00:00,control
+checkout_copy_v1,6,2026-01-01 11:15:00,treatment
+checkout_copy_v1,7,2026-01-01 12:00:00,control
+checkout_copy_v1,8,2026-01-01 12:30:00,treatment

@@ -1,0 +1,7 @@
+payment_id,booking_id,amount,payment_date,payment_status
+5001,1001,90.00,2026-01-12,settled
+5002,1002,75.00,2026-01-11,settled
+5003,1003,110.00,2026-01-14,settled
+5004,1004,150.00,2026-01-13,settled
+5005,1006,45.00,2026-01-13,settled
+5006,1007,100.00,2026-01-22,settled

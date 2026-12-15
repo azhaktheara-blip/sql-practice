@@ -1,0 +1,10 @@
+event_id,experiment_id,user_id,event_at,event_name
+1,checkout_copy_v1,1,2026-01-02 09:00:00,purchase
+2,checkout_copy_v1,1,2026-01-05 09:00:00,session
+3,checkout_copy_v1,2,2026-01-02 10:00:00,purchase
+4,checkout_copy_v1,3,2026-01-03 10:00:00,session
+5,checkout_copy_v1,4,2026-01-02 11:00:00,purchase
+6,checkout_copy_v1,4,2026-01-04 11:00:00,purchase
+7,checkout_copy_v1,5,2026-01-03 11:30:00,session
+8,checkout_copy_v1,6,2026-01-02 12:00:00,purchase
+9,checkout_copy_v1,7,2026-02-01 12:00:00,purchase
